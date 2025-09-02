@@ -1,0 +1,2 @@
+SELECT * FROM pytania WHERE answer LIKE "a" 
+

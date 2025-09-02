@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+    <link rel="stylesheet" href="./styl.css">
+</head>
+
+<body>
+    <header>
+        <h2>Chat</h2>
+    </header>
+    <main>
+        <div id="chat">
+            <div class="odpJ">
+                <img src="./Jolka.jpg" id="Jol">
+                <p>Cześć idziesz jutro do kina?</p>
+            </div>
+            <div class="odpK">
+                <p>Tak! A ty?</p>
+                <img src="./Krzysiek.jpg">
+            </div>
+        </div>
+        wpisz wiadomość:<input type="text" id="text">
+        <button id="send" onclick="wyslanieWiadomosci()">Wyśli</button>
+        <button id="randomAnswer" onclick="generuj()" >Generuj losową odpowiedź</button>
+    </main>
+    <aside>
+        <h3>Chaty</h3>
+        <ul>
+            <li>Ogólny</li>
+            <li>Tematyczne<ol>
+                    <li>Turystyczny</li>
+                    <li>Żeglarski</li>
+                    <li>Filatelistyczny</li>
+                    <li>Hodowla zwierzątek domowych</li>
+                </ol>
+            </li>
+        </ul>
+        <h3>Uczestnicy</h3>
+        <p>Jolanta Nowak</p>
+        <img src="./Jolka.jpg">
+        <p>Krzysztof Łukasiński</p>
+        <img src="./Krzysiek.jpg">
+    </aside>
+
+    <footer>Chat wykonał:Ja</footer>
+</body>
+<script src="./js.js"></script>
+</html>

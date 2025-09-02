@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista zadań JS 3</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <header>
+        <h1>Lista zadań powtórzeniowych JavaScript 3</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Zadanie 1</h2>
+            <p>Stwórz trzy pola formularza typu numerycznego - nie mogą przyjmować wartości ujemnych.</p>
+            <p>Sprawdź, czy z podanych wartości można złożyć trójkąt (czy suma długości dowolnych dwóch boków jest większa, niż trzeci bok - to sprawdzenie musi być prawdziwe dla każdego zestawu boków!)</p>
+            <p>Jeżeli tak, oblicz i wyświetl pod polami formularza obliczone pole, na podstawie wzoru poniżej:</p>
+            <img src="wzor.png">
+            <p>Jeżeli długości boków nie pozwalają na stworzenie trójkąta, wyświetl odpowiedni alert.</p>
+            <form id="triangleForm">
+                <label for="sideA">Bok A: </label>
+                <input type="number" id="sideA" name="sideA" min="0" required><br>
+                <label for="sideB">Bok B: </label>
+                <input type="number" id="sideB" name="sideB" min="0" required><br>
+                <label for="sideC">Bok C: </label>
+                <input type="number" id="sideC" name="sideC" min="0" required><br><br>
+                <button type="button" onclick="checkTriangle()">Sprawdź Trójkąt</button>
+            </form>
+            <div id="triangleResult" class="result"></div>
+            <br><br>
+        </section>
+
+        <section>
+            <h2>Zadanie 2</h2>
+            <p>Stwórz przycisk z napisem "Zadaj w myślach pytanie wyroczni i sprawdź, czy twoje myśli się spełnią".</p>
+            <p>Po kliknięciu w ten przycisk, ma wykonać się funkcja, która wylosuje liczbę z przedziału 0 - 100. Następnie wyświetli na stronie napis: "Prawdopodobieństwo, że tak się stanie, wynosi X%", gdzie w miejsce X zostanie wpisana wylosowana liczba.</p>
+            <p>Dodatkowo, jeżeli prawdopodobieństwo jest w zakresie 0 - 33%, napis ma być czerwony. Jeżeli jest w zakresie 34 - 66%, napis ma być żółty. Jeżeli jest w zakresie 67 - 100%, napis ma być zielony.</p>
+            <button onclick="askOracle()">Zadaj w myślach pytanie wyroczni i sprawdź, czy twoje myśli się spełnią</button>
+            <div id="oracleResult" class="result"></div>
+        
+            <br><br>
+        </section>
+
+        <section>
+            <h2>Zadanie 3</h2>
+            <p>Stwórz dwa tekstowe pola formularza. Po wciśnięciu przycisku, na stronie ma pojawić się napis, który składa się z tych słów, ale z zamienionymi pierwszymi literami (np. "liść dębu - diść lębu")</p>
+            <h2>Zadanie 3 - Zamiana liter</h2>
+            <form id="wordSwapForm">
+                <label for="word1">Pierwsze słowo: </label>
+                <input type="text" id="word1" name="word1" required><br>
+                <label for="word2">Drugie słowo: </label>
+                <input type="text" id="word2" name="word2" required><br><br>
+                <button type="button" onclick="swapLetters()">Zamień litery</button>
+            </form>
+            <div id="wordSwapResult" class="result"></div>
+        
+            <br><br>
+        </section>
+
+        <section>
+            <h2>Zadanie 4</h2>
+            <p>Stwórz pole formularza na tekst. W konsoli wyświetl informację "TAK/CZĘSCIOWO/NIE", w zależności od tego, czy tekst spełnia podane założenia:</p>
+            <ul>
+                <li>Czy tekst ma minimum 6 liter?</li>
+                <li>Czy w tekście znajduje się słowo "kot"?</li>
+                <li>Czy tekst zaczyna się z wielkiej litery?</li><br>
+            </ul>
+            <p>Jeżeli wszystkie założenia są spełnione - TAK. Jeżeli tylko jedno, lub dwa - CZĘŚCIOWO. Jeżeli żadne - NIE.</p>
+            <form id="textAnalysisForm">
+                <label for="textInput">Wpisz tekst: </label>
+                <input type="text" id="textInput" name="textInput" required><br><br>
+                <button type="button" onclick="analyzeText()">Analizuj tekst</button>
+            </form>
+            <div id="textAnalysisResult" class="result"></div>
+        </section>
+
+        <section>
+            <h2>Gotowe zadania</h2>
+            <p><a href="gotowe_3.html">Przejdź tutaj</a></p>
+        </section>
+    </main>
+</script>
+<script src="./js.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista zadań JS 2</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header>
+        <h1>Lista zadań powtórzeniowych JavaScript 2</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Zadanie 1</h2>
+            <p>Stwórz pole formularza z etykietą "wzrost w cm". Upewnij się, że użytkownik nie może wpisać tam wartości ujemnej. Dodaj tekst pomocniczy (placeholder)</p><p> Obok niego stwórz przycisk z napisem "konwertuj".</p><p>Po naciścnięciu przycisku, funkcja ma przekonwertować podany przez użytkownika wzrost w centymetrach na cale.</p><p>Wynik konwersji należy wpisać jako treść przycisku.</p><p>Stwórz kolejny taki zestaw pole-przycisk, który będzie konwertować wagę z kg na funty. Wyniki zaokrąglij do liczby całkowitej.</p>
+            <label for="wzrost">Wzrost w cm:</label>
+            <input type="number" id="wzrost" placeholder="np. 180" min="0">
+            <button onclick="konwertujWzrost()">konwertuj</button>
+          
+            <br><br>
+          
+            <!-- Pole wagi -->
+            <label for="waga">Waga w kg:</label>
+            <input type="number" id="waga" placeholder="np. 70" min="0">
+            <button onclick="konwertujWage()">konwertuj</button>
+        </section>
+
+        <section>
+            <h2>Zadanie 2</h2>
+            <p>Wykorzystując pętlę for i parseInt(prompt()) poproś użytkownika o 5 cyfr. Zapisz je w tablicy.</p><p>Następnie napisz algorytm sortowania bąbelkowego (bubble sort), który posortuje te liczby w kolejności.</p><p>Wizualizacja tego algorytmu sortującego <a href="https://www.youtube.com/watch?v=0BkoXZBbhfU">tutaj</a>.</p>
+            <h2>Sortowanie bąbelkowe</h2>
+            <button onclick="start()">Rozpocznij</button>
+            <pre id="wynik"></pre>
+        </section>
+
+        <section>
+            <h2>Zadanie 3</h2>
+            <p>Stwórz trzy przyciski z ikonami "kamień", "papier", "nożyce". Kliknięcie dowolnego z nich oznacza wybór użytkownika i ma uruchomić funkcję. To ma być funkcja z parametrem - czyli kliknięcie kamienia oznacza wykonanie funkcji "zad3(0)", kliknięcie papieru "zad3(1)", itd.</p><p>Funkcja losuje liczbę 0 - kamień, 1 - papier, 2 - nożyce.</p><p>Napisz logikę if-else-... która obsłuży tę grę.</p><p>Dodaj też licznik zwycięstw, remisów i przegranych. Niech wyświetla się w konsoli.</p>
+        
+  <h2>Kamień, Papier, Nożyce</h2>
+
+  <button onclick="zad3(0)">Kamień</button>
+  <button onclick="zad3(1)"> Papier</button>
+  <button onclick="zad3(2)"> Nożyce</button>
+
+  <p id="wynik"></p>
+        </section>
+
+        <section>
+            <h2>Zadanie 4</h2>
+            <p>Umieść na stronie wybrane zdjęcie.</p><p>Napisz funkcję, która wywołuje się od razu po załadowaniu strony, co 5 sekund i zmienia zdjęcie na następne w kolejce (np. zdj1.jpg na zdj2.jpg, itd.)</p><p>Obok zdjęcia umieść blok sekcji, w którym pojawi się opis tego zdjęcia, który również zmienia się automatycznie po czasie.</p>
+            <h2>Galeria zdjęć</h2>
+            <img id="zdjecie" src="zdj1.jpg" alt="Galeria zdjęć">
+            <div id="opis">Opis zdjęcia 1</div>
+    </section>
+
+        <section>
+            <h2>Zadanie 5</h2>
+            <p>Stwórz listę wydatków i oszczędności użytkownika. Stwórz blok sekcji, w którym będzie przechowywany stan konta bankowego użytkownika (na początek niech to będzie 1000 zł)</p><p>Pod tą sekcją, stwórz dwa pola formularza: tekstowe (na wpisywanie co to za wydatek lub oszczędność) i numeryczne (na wpisywanie kwoty). Obok nich, przycisk "zatwierdź".</p><p>Funkcja przypisana do przycisku ma najpierw sprawdzić, czy użytkownik chce do konta coś dodać, czy z niego odjąć - jeżeli chciałby odjąć kwotę przekraczająca stan konta uniemożliw mu to.</p><p>Następnie dodaje do listy wydatków/oszczędności (zwykła lista nieuporządkowana) wpis, na podstawie tego, co użytkownik wpisał w pola formularza. Odpowiednia kwota jest też dodawana/odejmowana od stanu konta.</p>
+            <h2>Stan konta</h2>
+            <div id="konto">Aktualny stan konta: 1000 zł</div>
+          
+            <h3>Dodaj wydatek lub oszczędność</h3>
+          
+            <input type="text" id="nazwa" placeholder="np. Zakupy">
+            <input type="number" id="kwota" placeholder="np. 200">
+            <select id="typ">
+              <option value="dodaj">Oszczędność (+)</option>
+              <option value="odejmij">Wydatek (-)</option>
+            </select>
+            <button onclick="zatwierdz()">Zatwierdź</button>
+          
+            <h3>Lista operacji:</h3>
+            <ul id="lista"></ul>
+        </section>
+
+        <section>
+            <h2>Zadanie 6</h2>
+            <p>Napisz algorytm, który sprawdzi, czy podany przez użytkownika rok jest rokiem przestępnym (ma 366 dni), według następujących reguł.</p>
+            <p>Jeżeli rok nie jest podzielny przez 4, jest zwykły.</p>
+            <p>Jeżeli jest podzielny przez 4 i do tego nie jest podzielny przez 100, jest przestępny.</p><p>Jeżeli jest podzielny przez 4 i 100, ale nie jest podzielny przez 400, jest zwykły.</p>
+            <p>W pozostałych przypadkach, jest przestępny.</p>
+            <h2>Sprawdź czy rok jest przestępny</h2>
+
+            <input type="number" id="rok" placeholder="np. 2024">
+            <button onclick="sprawdzRok()">Sprawdź</button>
+          
+            <p id="wynik"></p>
+        </section>
+
+        <section>
+            <h2>Zadanie 7</h2>
+            <p>Stwórz pole typu "select" z kilkoma przypisanymi polami "option" - lista rozwijana. Na każdym z tych pól napisz nazwę jakiejś czcionki, którą możesz wykorzystać na stronie.</p><p>Obok tego pola, stwórz pole numeryczne, w którym użytkownik może określić wielkość czcionki.</p><p>Obok nich stwórz pole, w którym użytkownik może wpisać jakiś tekst. Obok nich przycisk uruchamiający funkcję.</p><p>Funkcja ma pobrać tekst z pola formularza i wpisać go do jakiegoś nowego pola (np. sekcji), ale zachowując wybraną przez użytkownika czcionkę i jej wielkość.</p>
+            <h2>Wybierz czcionkę i rozmiar</h2>
+
+            <label for="czcionka">Czcionka:</label>
+            <select id="czcionka">
+              <option value="Roboto">Roboto</option>
+              <option value="Courier">Courier Prime</option>
+              <option value="Pacifico">Pacifico</option>
+            </select>
+          
+            <label for="rozmiar">Wielkość (px):</label>
+            <input type="number" id="rozmiar" placeholder="np. 24" value="24">
+          
+            <br><br>
+          
+            <input type="text" id="tekst" placeholder="Wpisz swój tekst">
+            <button onclick="wyswietl()">Wyświetl tekst</button>
+          
+            <div id="wynik"></div>
+          
+        </section>
+
+        <section>
+            <h2>Zadanie 8</h2>
+            <p>Stwórz blok "div", który będzie korzystał z animacji @keyframes i przemieszczał się po stronie od lewej do prawej, odbijając się.</p><p>Po kliknięciu tego diva, animacja ma przyspieszyć o pewną wartość (zmodyfikuj skryptem wartość "animation-duration", np. podziel ją na pół). Kolejne kliknięcia mają dalej przyspieszać animację.</p>
+            <h2>Kliknij, aby przyspieszyć!</h2>
+            <div id="animowanyDiv" onclick="przyspiesz()"></div>
+          
+        </section>
+
+        <section>
+            <h2>Zadanie 9</h2>
+            <p>Stwórz blok z obrazkiem. Pod nim input typu "range" - suwak.</p><p>Zmiana wartości suwaka ma powodować nałożenie na obrazek filtru rozmycia "blur" o zadanej wartości.</p><p>Możesz pod spodem dodać inne suwaki, które dodają inne efekty (np. sepię, jasność)</p>
+            <h2>Edytuj zdjęcie za pomocą suwaków</h2>
+
+            <img id="foto" src="https://static.wikia.nocookie.net/naruto/images/3/36/Naruto_Uzumaki.png/revision/latest?cb=20240606132256&path-prefix=pl" alt="Twoje zdjęcie">
+          
+            <div class="slider-group">
+              <label>Blur: </label>
+              <input type="range" min="0" max="10" step="0.1" value="0" id="blur" oninput="zmienFiltr()">
+            </div>
+          
+            <div class="slider-group">
+              <label>Sepia: </label>
+              <input type="range" min="0" max="1" step="0.01" value="0" id="sepia" oninput="zmienFiltr()">
+            </div>
+          
+            <div class="slider-group">
+              <label>Jasność: </label>
+              <input type="range" min="0.5" max="2" step="0.1" value="1" id="brightness" oninput="zmienFiltr()">
+            </div>
+        </section>
+
+        <section>
+            <h2>Zadanie 10</h2>
+            <p>Stwórz kalkulator BMI (wzory i opisy <a href="https://www.calculator.net/bmi-calculator.html">tutaj</a>), pobierający od użytkownika wzrost i wagę (możesz użyć pól z zadania 1.). Następnie zapisz obliczone BMI w localStorage i wyświetl użytkownikowi je jako alert() przy następnym odświeżeniu strony.</p>
+            <h2>Kalkulator BMI</h2>
+
+            <label for="wzrost">Wzrost (cm):</label>
+            <input type="number" id="wzrost" placeholder="np. 180" min="0">
+            <br><br>
+          
+            <label for="waga">Waga (kg):</label>
+            <input type="number" id="waga" placeholder="np. 70" min="0">
+            <br><br>
+          
+            <button onclick="obliczBMI()">Oblicz BMI</button>
+          
+            <p id="wynik"></p>
+        </section>
+
+        <section>
+            <h2>Gotowe zadania</h2>
+            <p><a href="gotowe_2.html">Przejdź tutaj</a></p>
+        </section>
+    </main>
+</script>
+</body>
+<script src="./js.js"></script>
+</html>

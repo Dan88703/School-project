@@ -1,0 +1,8 @@
+SELECT nazwa, cena FROM towary ORDER BY nazwa ASC LIMIT 4;
+
+
+SELECT cena FROM towary WHERE nazwa ='Cyrkiel';
+
+SELECT nazwa FROM towary;
+
+SELECT promocja, COUNT(promocja) AS ilosc FROM towary GROUP BY promocja;

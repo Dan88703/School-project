@@ -1,0 +1,13 @@
+SELECT dataZadania, wpis FROM zadania WHERE miesiac LIKE 'sierpien';
+
+zad2
+
+SELECT miesiac, rok FROM zadania WHERE dataZadania LIKE '2020-08-07';
+
+zad3
+
+SELECT miesiac,COUNT(wpis) FROM zadania WHERE wpis LIKE "Weterynarz%";
+
+zad4
+
+UPDATE zadania SET wpis = "Wycieczka:Zalew Mietkowski" WHERE dataZadania LIKE "2020-08-09";

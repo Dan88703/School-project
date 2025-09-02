@@ -1,0 +1,21 @@
+NAPISZ ZAPYTANIA, KTÓRE DODAJĄ DO TABELI NASTĘPUJĄCE REKORDY
+ 1. Dodaj do tabeli auta nowy samochód Lamborghini Aventador przebieg 500 km rocznik 2022 kolor gold i ubezpieczenie 8000 zł
+ 2. Za pomocą jednego zapytania dodaj 2 nowe samochody, które kupiliśmy prosto z salonu 
+ 3. Dodaj 2 nowych klientów, każdego inną metodą. 
+ 4. Dodaj klienta o nazwisku Hu-o-ming niestety jego imię jest zapisane po chińsku i porostu je pominiemy żeby nie utrudniać sobie życia, tak samo zrobimy z dowodem. Adres. Malinowa 8 Wrocław. klient jest Mężczyzną 
+ 5.Nasz nowy Klient pochodzenia Chińskiego zamówił lamborghini w dniu dzisiejszym, za kwotę 4000zł
+ 6. dodaj 2 dowolne zamówienia do naszej bazy 
+ 
+ Napisz zapytania które zaktualizują informacje w bazie. 
+ 1. zamówienie nr. 2 przedłużyło się o tydzień, popraw właściwe rekordy w bazie. 
+ 2. Pan Jan przerysował nasz samochód, dopisz do jego wypożyczenia opłatę w wysokości 1500 zł
+ 3. Inflacja dopadła również i nas, musimy podnieść ubezpieczenie samochodów o 15% 
+ 4. Robimy promocję dla stałych klientów wybierz sobie klienta i daj mu 30zł rabatu 
+ 5. Pan Hu-o-ming wyrobił sobie Polski dokument tożsamości zaktualizuj informacje w bazie nr D.O CTY887766
+ 6. Fiesta w zeszłym miesiącu przejechała 800 km, punto przejechało 500 km a Astra 1030, popraw informacje w tabeli auta 
+ 
+ USUŃ z tabeli 
+ 1. usuń kolor samochodu opel corsa, po ostatniej naprawie ciężko zdefiniować jaki ten kolor właściwie jest wiec pole niech lepiej pozostanie puste.
+ 2. Ford focus został wczoraj skasowany, nie opłaca się go naprawiać dlatego usuń go z tabeli 
+ 3. usuń 2 najstarszych klientów z naszej bazy, od lat nic nie zamawiali po co zaśmiecać nimi przestrzeń dyskową 
+ 4. klient właśnie zadzwonił że jednak się rozmyślił usuń ostatnie zamówienie

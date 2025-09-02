@@ -1,0 +1,13 @@
+zad1
+
+SELECT nazwa FROM towary WHERE promocja = 1;
+
+zad2
+SELECT cena FROM towary WHERE nazwa = 'cienkopis';
+
+zad3
+SELECT d.nazwa, COUNT(t.cena) AS ilosc FROM dostawcy d JOIN towary t on d.id = t.idDostawcy GROUP BY d.nazwa;
+
+zad4
+ALTER TABLE dostawcy
+ADD COLUMN e_mail TEXT;
